@@ -11,3 +11,37 @@ city_list[0] = f"Poznan, {new_country}; 52,41; 16,93"
 print(city_list)
 city = tuple(city_list)
 print(city)
+print('--------------------------------')
+mine = {
+    "pizza", "cigkofte", "kebap", "pierogi",
+       "manti"}
+friend = {
+    "pizza", "kebap", "pierogi", "salad", "burger"
+    }
+all_food = mine | friend
+print(all_food)
+samefood = mine & friend
+print(samefood)
+differentfoods = mine ^ friend
+print(differentfoods)
+myfoods = mine - friend
+print(myfoods)
+print('--------------------------------')
+words = {
+    "hat":"sapki", "fire":"ates", "water":"su", "air":"hava"
+}
+print(words["hat"])
+print(len(words))
+
+words["earth"] = "toprak"
+words["hat"] = "sapka"
+print(words)
+
+words.update({
+    "river":"dere", "hill":"tepe"
+})
+print(words)
+
+print(list(words.keys()))
+print(list(words.values()))
+print(list(words.items()))
